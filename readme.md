@@ -26,3 +26,5 @@ This tool helps users create strong passwords by checking against common securit
 git clone https://github.com/<kuralesohan9>/password-checker.git
 cd password-checker
 ```
+### 2.Run the file
+python password_checker.py
